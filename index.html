@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus sites favoritos</title>
+
+    <style>
+        /* Estilo geral da página */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6; /* Fundo cinza bem claro */
+            color: #333;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Estilo do cabeçalho */
+        .cabecalho {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .cabecalho h2 {
+            color: #2c3e50;
+            font-size: 2rem;
+            border-bottom: 4px solid #e74c3c; /* Linha de destaque */
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* Container para organizar os sites lado a lado */
+        .grade-sites {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            max-width: 1200px;
+        }
+
+        /* Estilo de "Cartão" para cada site */
+        .cartao {
+            background-color: #ffffff;
+            border-radius: 15px; /* Bordas arredondadas */
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1); /* Sombra suave */
+            width: 320px;
+            text-align: center;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease; /* Animação suave */
+            padding-bottom: 25px;
+        }
+
+        /* Efeito ao passar o mouse por cima do cartão */
+        .cartao:hover {
+            transform: translateY(-10px); /* O cartão sobe um pouco */
+            box-shadow: 0 12px 20px rgba(0,0,0,0.2); /* A sombra fica mais forte */
+        }
+
+        /* Estilo do título do site */
+        .cartao h1 {
+            font-size: 1.5rem;
+            color: #34495e;
+            margin: 20px 0 15px 0;
+        }
+
+        /* Estilo das imagens */
+        .cartao img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover; /* Faz a imagem preencher o espaço sem distorcer */
+            border-bottom: 1px solid #eee;
+        }
+
+        /* Estilo do link transformado em botão */
+        .botao {
+            display: inline-block;
+            background-color: #e74c3c; /* Cor do botão */
+            color: white;
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+
+        /* Efeito ao passar o mouse no botão */
+        .botao:hover {
+            background-color: #c0392b; /* Fica um pouco mais escuro */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cabecalho">
+        <h2>Meus sites favoritos: Eduardo Nobuyuki Ariga</h2>
+    </div>
+
+    <div class="grade-sites">
+
+        <div class="cartao">
+            <h1>TikTok</h1>
+            <a href="https://www.tiktok.com" target="_blank">
+                <img src="tiktok.jpg" alt="Imagem do TikTok">
+            </a>
+            <a href="https://www.tiktok.com" target="_blank" class="botao">Acessar TikTok</a>
+        </div>
+
+        <div class="cartao">
+            <h1>YouTube</h1>
+            <a href="https://www.youtube.com" target="_blank">
+                <img src="youtube.jpg" alt="Imagem do YouTube">
+            </a>
+            <a href="https://www.youtube.com" target="_blank" class="botao">Acessar YouTube</a>
+        </div>
+
+        <div class="cartao">
+            <h1>Instagram</h1>
+            <a href="https://www.instagram.com" target="_blank">
+                <img src="instagram.jpg" alt="Imagem do Instagram">
+            </a>
+            <a href="https://www.instagram.com" target="_blank" class="botao">Acessar Instagram</a>
+        </div>
+
+        <div class="cartao">
+            <h1>Plataforma Assad</h1>
+            <a href="https://plataformaassad.com.br/" target="_blank">
+                <img src="assad.jpg" alt="Imagem da Plataforma Assad">
+            </a>
+            <a href="https://plataformaassad.com.br/" target="_blank" class="botao">Acessar Plataforma</a>
+        </div>
+
+        <div class="cartao">
+            <h1>Spotify</h1>
+            <a href="https://open.spotify.com" target="_blank">
+                <img src="spotify.jpg" alt="Imagem do Spotify">
+            </a>
+            <a href="https://open.spotify.com" target="_blank" class="botao">Acessar Spotify</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
